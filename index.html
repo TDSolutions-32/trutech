@@ -187,7 +187,7 @@ dialog .btn{min-height:60px;font-size:19px}dialog .btn[disabled]{opacity:.65;cur
 <script>
 {
 // Where sign-ups go: the Apps Script inside the "TruTech Futures Sign-ups" Google Sheet (copy in _src/signup-backend.gs).
-const SIGNUP='__ENDPOINT__';
+const SIGNUP='https://script.google.com/macros/s/AKfycbw4DDzQXLRZy6tQhzrxDjapC6L5Tku-1JeUVBANV0E8zNOMd6neMNQXBlKAL30WWUVzaw/exec';
 const $=i=>document.getElementById(i);
 const nav=$('nav'),mb=$('mb'),menu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};
 mb.onclick=()=>menu(!nav.classList.contains('open'));nav.onclick=e=>{if(e.target.closest('a'))menu(false)};

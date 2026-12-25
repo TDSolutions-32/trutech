@@ -165,7 +165,7 @@ export function makeWorld(host, bubble, calm) {
     for (const t of [...tweens]) { const k = clamp((now - t.s) / t.ms); t.fn(k); if (k >= 1) { tweens.delete(t); t.ok(); } }
     if (!on || !w) return; frames++;
     // step quality down on slower devices
-    if (!forced && frames > 40 && raw < 400) { slow = slow * .95 + (raw > 27 ? 1 : 0) * .05; if (slow > .7) { slow = 0; frames = 0; if (ratio > 1) { ratio = Math.max(1, ratio * .75); size(); } else if (bloom.enabled) bloom.enabled = false; } }
+    if (!forced && frames > 40 && raw < 400) { slow = slow * .95 + (raw > 42 ? 1 : 0) * .05; if (slow > .7) { slow = 0; frames = 0; if (ratio > 1) { ratio = Math.max(1, ratio * .75); size(); } else if (bloom.enabled) bloom.enabled = false; } }
     aim(); const f = calm ? 1 : 1 - Math.exp(-dt * (tour > 0 ? 7 : 3.6)); cv.p.lerp(want.p, f); cv.t.lerp(want.t, f); cv.ox = mix(cv.ox, want.ox, f); cv.oy = mix(cv.oy, want.oy, f);
     ptr.a = mix(ptr.a, calm ? 0 : ptr.x, .05); ptr.b = mix(ptr.b, calm ? 0 : ptr.y, .05); cam.position.copy(cv.p); const far = cv.p.distanceTo(cv.t); cam.position.x += ptr.a * far * .13; cam.position.y = Math.max(.1, cam.position.y - ptr.b * far * .06); cam.setViewOffset(w, h, cv.ox * w, cv.oy * h, w, h); cam.lookAt(cv.t); cam.updateMatrixWorld();
     // the day: levels bring the sunrise, and so does scrolling on

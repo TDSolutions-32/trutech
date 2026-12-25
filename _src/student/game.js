@@ -37,7 +37,7 @@ function makeWorld(host) {
   const mesh = (g, m, p = [0, 0, 0], r = [0, 0, 0]) => { const o = new T.Mesh(g, m); o.position.set(...p); o.rotation.set(...r); o.castShadow = o.receiveShadow = true; return o; };
   const box = (w, h, d, m, p, r) => mesh(new RoundedBoxGeometry(w, h, d, 3, Math.min(w, h, d) * .07), m, p, r);
   const pill = (w, h, d, m, p, r) => mesh(new RoundedBoxGeometry(w, h, d, 6, Math.min(w, h, d) * .46), m, p, r);
-  const cyl = (a, b, h, m, p, r) => mesh(new T.CylinderGeometry(a, b, h, 28), m, p, r);
+  const cyl = (a, b, h, m, p, r) => mesh(new T.CylinderGeometry(a, b, h, a > .5 ? 96 : 28), m, p, r);
   const G = (...k) => { const g = new T.Group(); g.add(...k); return g; };
   const FR = [Math.PI / 2, 0, 0];
 
@@ -76,7 +76,7 @@ function makeWorld(host) {
     board.visible = mode !== 'near'; stand.visible = !board.visible;
     const w = host.clientWidth, h = host.clientHeight, a = w / h, k = Math.tan(T.MathUtils.degToRad(16));
     gl.setSize(w, h, false); cam.aspect = a; cam.updateProjectionMatrix();
-    if (mode === 'near') { const d = Math.max(1.2 / k, 1.42 / (k * a)); want = { p: new T.Vector3(.55, .32, 1).normalize().multiplyScalar(d).add(new T.Vector3(0, .56, 0)), t: new T.Vector3(0, .56, 0) }; }
+    if (mode === 'near') { const d = Math.max(1.3 / k, 1.46 / (k * a)); want = { p: new T.Vector3(.55, .32, 1).normalize().multiplyScalar(d).add(new T.Vector3(0, .5, 0)), t: new T.Vector3(0, .5, 0) }; }
     else { const d = Math.max(3.2 / k, 3.6 / (k * a)); want = { p: new T.Vector3(.36, .84, 1).normalize().multiplyScalar(d), t: new T.Vector3(0, -.12, 0) }; }
   };
   new ResizeObserver(() => { frame(); if (calm) snap(); }).observe(host);

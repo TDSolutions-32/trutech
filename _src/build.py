@@ -253,6 +253,10 @@ def build():
     page = page.replace("{{signup}}", signup).replace("{{game}}", ver("assets/student-game.js"))
     (ROOT / "students.html").write_text(page)
     print("built students.html (student page)")
+    # The page for ages 18 to 28. Its missions are bundled from _src/level/ (see README).
+    page = (ROOT / "_src" / "level" / "index.html").read_text()
+    (ROOT / "levelup.html").write_text(page.replace("{{signup}}", signup).replace("{{level}}", ver("assets/levelup.js")))
+    print("built levelup.html (ages 18 to 28)")
 
 if __name__ == "__main__":
     build()

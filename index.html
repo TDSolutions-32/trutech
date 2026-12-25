@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;800;900&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--deep:#073b40;--teal:#0e8c8e;--bright:#30cac9;--tint:#e8f8f8;--gold:#f5b52e;--ink:#17282b;--char:#2b2f33;--w:min(1200px,100% - 40px)}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:71px}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.04;margin:0;text-wrap:balance}h2{font-size:clamp(34px,5vw,58px);font-weight:800;letter-spacing:-.02em}h3{font-size:25px;font-weight:800}
 p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%}section{padding:clamp(64px,9vw,120px) 0}.in{width:var(--w);margin:auto}
@@ -39,7 +39,7 @@ nav{display:flex;align-items:center;gap:26px}nav a:not(.btn){text-decoration:non
 <header><div class="in">
 <a class="brand" href="#top"><img src="assets/logo-sm.webp" alt="" width="44" height="44">TruTech Futures</a>
 <button id="mb" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
-<nav id="nav"><a href="#why">Why it matters</a><a href="#programs">Programs</a><a href="#community">Community</a><a href="#business">Our tech services</a><a href="#contact">Contact</a><a class="btn" href="#help">Get involved</a></nav>
+<nav id="nav"><a href="#why">Why it matters</a><a href="#programs">Programs</a><a href="students.html">Students</a><a href="#community">Community</a><a href="#business">Our tech services</a><a href="#contact">Contact</a><a class="btn" href="#help">Get involved</a></nav>
 </div></header>
 <main id="main">
 <style>
@@ -59,7 +59,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;heigh
 <section class="hero" id="top"><div class="in">
 <div class="say"><h1>Give a kid a shot. Watch what they build.</h1>
 <p>TruTech Futures gives young people ages 12 to 28 in Onslow County free tech skills, a mentor, and small grants to get started.</p>
-<div class="row"><a class="btn" href="#help" data-go="sponsor">Sponsor a student</a><a class="btn line" href="#help" data-go="join">Join the program</a></div></div>
+<div class="row"><a class="btn" href="#help" data-go="sponsor">Sponsor a student</a><a class="btn line" href="students.html">I’m a student</a></div></div>
 <div class="stage"><div class="fig"><img id="kid" src="assets/jabari-kid.webp" width="452" height="1150" alt="Jabari, a smiling cartoon boy in a mustard hoodie, holding a robot made of cardboard"><img id="grown" src="assets/jabari-grown.webp" width="474" height="1150" alt="Jabari grown up, in a blazer, holding the finished robot" style="opacity:0"></div>
 <div class="grow"><label for="age" id="agel">Slide to see Jabari grow up</label><input type="range" id="age" min="0" max="100" value="0"></div></div>
 </div></section>
@@ -98,23 +98,22 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;heigh
 </div></div></section>
 
 <style>
-.help{background:var(--deep);color:#fff}.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:40px 0 18px}
+.help{background:var(--deep);color:#fff}.ways{display:grid;grid-template-columns:3fr 1fr;gap:10px;margin:40px 0 18px}.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.stu{display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;border-radius:18px;background:var(--bright);color:#04282b;font-weight:700;font-size:18px;text-decoration:none;padding:10px}.stu::after{content:"";width:9px;height:9px;border:solid;border-width:3px 3px 0 0;transform:rotate(45deg)}.stu:hover{background:#6ee6e2}
 .tabs button{min-height:64px;border:0;border-radius:18px;background:#ffffff1a;color:#fff;font:700 18px Figtree,sans-serif;cursor:pointer;padding:10px}.tabs button:hover{background:#ffffff2e}.tabs [aria-selected=true]{background:var(--gold);color:#1c1503}
 .pane{background:#fff;color:var(--ink);border-radius:32px;padding:clamp(26px,4.5vw,56px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}.pane[hidden]{display:none}
 .pane h3{font-size:clamp(28px,3.4vw,42px)}.pane p{margin:16px 0 24px}.pane ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}.pane li{padding-left:36px;position:relative}.pane li::before{content:"";position:absolute;left:2px;top:4px;width:9px;height:16px;border:solid var(--teal);border-width:0 4px 4px 0;transform:rotate(42deg)}
 .calc{background:var(--tint);border-radius:24px;padding:28px;text-align:center}.step{display:flex;align-items:center;justify-content:center;gap:18px;margin:12px 0}.step button{width:54px;height:54px;border-radius:50%;border:0;background:var(--teal);color:#fff;font:700 28px/1 Figtree;cursor:pointer}.step output{font:900 76px/1 Gabarito,sans-serif;min-width:96px}
 .calc strong{display:block;font:800 30px/1.2 Gabarito,sans-serif}.lv{border-top:2px solid #cfe6e6;margin-top:20px;padding-top:16px;display:grid;gap:8px;text-align:left}.lv div{display:flex;justify-content:space-between;gap:12px;font-size:16px}.lv b{white-space:nowrap}.fine{font-size:15px!important;color:#4b5b5e;margin-bottom:0!important}
-@media(max-width:900px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.pane{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.ways{grid-template-columns:minmax(0,1fr)}.tabs button{font-size:16px;padding:8px 4px}.pane{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="help" id="help"><div class="in"><h2>How do you want to help?</h2>
-<div class="tabs" role="tablist" aria-label="Ways to get involved"><button role="tab" id="t-sponsor" aria-controls="sponsor">Sponsor</button><button role="tab" id="t-mentor" aria-controls="mentor">Mentor</button><button role="tab" id="t-hire" aria-controls="hire">Hire or host</button><button role="tab" id="t-join" aria-controls="join">I’m a student</button></div>
+<div class="ways"><div class="tabs" role="tablist" aria-label="Ways to get involved"><button role="tab" id="t-sponsor" aria-controls="sponsor">Sponsor</button><button role="tab" id="t-mentor" aria-controls="mentor">Mentor</button><button role="tab" id="t-hire" aria-controls="hire">Hire or host</button></div><a class="stu" href="students.html">I’m a student</a></div>
 <div class="pane" role="tabpanel" id="sponsor" aria-labelledby="t-sponsor"><div><h3>$12 a month sponsors one student for a year</h3><p>It covers a seat in a Tech Ready workshop, and the rest goes to Launch Grants. Our first goal is 27 students by January 31, 2027.</p><a class="btn" data-form="support" data-help="sponsor" href="contact.html">Sponsor a student</a>
 <p class="fine" style="margin-top:22px">Gifts are made to One Step Transitional Home Ministry, Inc., which sends your tax receipt and keeps 7% to manage the fund. To give by check, write “TruTech Futures” in the memo. Students are chosen by a committee, so sponsors can’t pick a specific young person.</p></div>
 <div class="calc"><span>Students you’ll sponsor</span><div class="step"><button id="less" aria-label="One fewer student">−</button><output id="n" aria-live="polite">1</output><button id="more" aria-label="One more student">+</button></div><strong id="mo">$12 a month</strong><span id="yr">or $144 for the year</span>
 <div class="lv"><div><span>Sponsor a workshop for about 10 students</span><b>$1,076</b></div><div><span>Business: 10 students for a year</span><b>$1,440</b></div></div></div></div>
 <div class="pane" role="tabpanel" id="mentor" aria-labelledby="t-mentor" hidden><div><h3>Be the person who says “you can do this”</h3><p>You don’t have to work in tech. If you’ve built a career, a trade or a business, a young person here needs to hear how.</p><a class="btn" data-form="support" data-help="mentor" href="contact.html">Become a mentor</a></div><ul><li>Share what you know, one on one or in a group</li><li>Help with résumés and practice interviews</li><li>Let a student shadow you at work</li><li>Adults who work with minors complete a background check first</li></ul></div>
 <div class="pane" role="tabpanel" id="hire" aria-labelledby="t-hire" hidden><div><h3>Open a door at your business</h3><p>Host a student for a day, offer a paid internship, or hire someone who’s ready to work.</p><a class="btn" data-form="support" data-help="hire" href="contact.html">Offer an opportunity</a></div><ul><li>Job shadow days</li><li>Paid internships</li><li>Entry-level jobs</li><li>Donated laptops, software, supplies or space</li></ul></div>
-<div class="pane" role="tabpanel" id="join" aria-labelledby="t-join" hidden><div><h3>You belong here. Beginners welcome.</h3><p>If you’re 12 to 28 and live or go to school in Onslow County, tell us what you want to learn. Under 18? Ask a parent or guardian to sign you up.</p><a class="btn" data-form="join" href="contact.html">Sign up free</a></div><ul><li>No experience needed</li><li>No computer? Tell us when you sign up</li><li>Foster youth, cadets and students in under-resourced schools get priority</li><li>You can also sign up at One Step Transitional Home Ministry in Jacksonville</li></ul></div>
 </div></section>
 
 <style>
@@ -172,17 +171,6 @@ dialog .btn{min-height:60px;font-size:19px}dialog .btn[disabled]{opacity:.65;cur
 <label class="ok wide"><input type="checkbox" name="updates" value="yes"><span>Email me TruTech Futures news. I can stop any time.</span></label>
 <p class="bad wide" role="alert" hidden></p><button class="btn wide" type="submit">Send it</button>
 <p class="note wide">We use this only to follow up with you. <a href="privacy.html">Privacy</a></p></form>
-<form id="f-join" novalidate hidden><input type="hidden" name="form" value="student"><div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
-<fieldset class="wide"><legend>How old is the student?</legend><div class="chips"><label><input type="radio" name="age" value="12 to 17" id=a-minor required><span>12 to 17</span></label><label><input type="radio" name="age" value="18 to 28" id=a-adult required><span>18 to 28</span></label></div></fieldset>
-<p class="wide tip" id="if-minor" hidden>A parent or guardian needs to fill this out. If you’re the student, hand them the phone.</p>
-<div class="f"><label for="j-name">Student’s first name</label><input id="j-name" name="name" type="text" required maxlength="60" autocomplete="off"></div><div class="f" id="if-guardian" hidden><label for="j-guard">Parent or guardian’s name</label><input id="j-guard" name="guardian" maxlength="100" autocomplete="name"></div>
-<div class="f"><label for="j-email"><span data-adult="Your email" data-minor="Parent or guardian’s email">Your email</span></label><input id="j-email" name="email" type="email" required autocomplete="email" maxlength="120"></div><div class="f"><label for="j-phone"><span data-adult="Your phone" data-minor="Parent or guardian’s phone">Your phone</span> <i>optional</i></label><input id="j-phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
-<fieldset class="wide"><legend>What sounds good?</legend><small>Pick as many as you like.</small><div class="chips"><label><input type="checkbox" name="learn" value="Coding and web design"><span>Coding and web design</span></label><label><input type="checkbox" name="learn" value="Cybersecurity"><span>Cybersecurity</span></label><label><input type="checkbox" name="learn" value="Networking and computer repair"><span>Networking and computer repair</span></label><label><input type="checkbox" name="learn" value="AI tools"><span>AI tools</span></label><label><input type="checkbox" name="learn" value="Certifications"><span>Certifications</span></label><label><input type="checkbox" name="learn" value="Internships and jobs"><span>Internships and jobs</span></label><label><input type="checkbox" name="learn" value="A mentor"><span>A mentor</span></label></div></fieldset>
-<fieldset class="wide"><legend>Is there a computer at home to use?</legend><div class="chips"><label><input type="radio" name="computer" value="Yes"><span>Yes</span></label><label><input type="radio" name="computer" value="No"><span>No</span></label><label><input type="radio" name="computer" value="I share one"><span>It’s shared</span></label></div></fieldset>
-<div class="f wide"><label for="j-msg">Anything we should know? <i>optional</i></label><small id="j-msg-h">Please leave out medical details, school ID numbers and Social Security numbers.</small><textarea id="j-msg" name="message" rows="3" aria-describedby="j-msg-h" maxlength="1000"></textarea></div>
-<label class="ok wide"><input type="checkbox" name="permission" value="yes" id="j-perm" required><span data-adult="TruTech Futures may contact me about the program." data-minor="I’m the student’s parent or guardian, and TruTech Futures may contact me about the program.">TruTech Futures may contact me about the program.</span></label>
-<p class="bad wide" role="alert" hidden></p><button class="btn wide" type="submit">Sign up free</button>
-<p class="note wide">Only program staff see this. <a href="privacy.html">Privacy</a></p></form>
 <div class="done" id="done" hidden><h3 tabindex="-1">Thank you!</h3><p id="dm"></p><button class="btn" id="dd" type="button">Back to the site</button></div></dialog>
 <script>
 {
@@ -204,13 +192,11 @@ tabs.forEach((t,i)=>{t.onclick=()=>show(t.getAttribute('aria-controls'));t.onkey
 show('sponsor');document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>show(a.dataset.go)));
 let n=1;const set=d=>{n=Math.min(27,Math.max(1,n+d));$('n').textContent=n;$('mo').textContent=`$${(12*n).toLocaleString()} a month`;$('yr').textContent=`or $${(144*n).toLocaleString()} for the year`};
 $('less').onclick=()=>set(-1);$('more').onclick=()=>set(1);
-const dlg=$('dlg'),F={support:$('f-support'),join:$('f-join')},TITLE={support:'Lend a hand',join:'Sign up free'};
+const dlg=$('dlg'),F={support:$('f-support')},TITLE={support:'Lend a hand'};
 let opened=0,busy=false;const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2);
 const toggle=(id,on)=>{const b=$(id);b.hidden=!on;b.querySelectorAll('input,select').forEach(x=>x.disabled=!on)};
 const sync=()=>{toggle('if-sponsor',$('h-sponsor').checked);toggle('if-skills',$('h-mentor').checked||$('h-hire').checked);
-if($('h-sponsor').checked)toggle('if-count',$('s-level').selectedIndex<2);
-const m=$('a-minor').checked;$('if-minor').hidden=!m;toggle('if-guardian',m);$('j-guard').required=m;
-F.join.querySelectorAll('[data-minor]').forEach(e=>e.textContent=m?e.dataset.minor:e.dataset.adult)};
+if($('h-sponsor').checked)toggle('if-count',$('s-level').selectedIndex<2);};
 dlg.addEventListener('change',sync);sync();
 const openForm=(k,help)=>{Object.keys(F).forEach(x=>F[x].hidden=x!==k);$('done').hidden=true;$('dt').textContent=TITLE[k];
 if(help){$('h-'+help).checked=true;if(help==='sponsor')$('s-count').value=n;sync()}
@@ -220,7 +206,7 @@ $('dx').onclick=$('dd').onclick=()=>dlg.close();dlg.addEventListener('close',()=
 const box=el=>el.closest('.f,fieldset,.ok');
 const clear=el=>{el.removeAttribute('aria-invalid');box(el)?.querySelector('.err')?.remove()};
 const flag=(el,msg)=>{clear(el);el.setAttribute('aria-invalid','true');const s=document.createElement('span');s.className='err';s.textContent=msg;box(el).append(s)};
-const WHY={name:'Please add a name.',email:'Please add an email like name@example.com.',guardian:'Please add the parent or guardian’s name.',age:'Please pick an age group.',permission:'Please check this box so we can reach you.',students:'Please enter a number from 1 to 27.'};
+const WHY={name:'Please add a name.',email:'Please add an email like name@example.com.',students:'Please enter a number from 1 to 27.'};
 const good=el=>el.name==='email'?/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()):el.type==='text'&&el.required?!!el.value.trim():el.checkValidity();
 Object.entries(F).forEach(([k,f])=>{
 f.addEventListener('input',e=>{const el=e.target.type==='radio'?f.elements[e.target.name][0]:e.target;if(el.getAttribute('aria-invalid')&&good(el))clear(el)});
@@ -233,7 +219,7 @@ try{await new Promise(r=>setTimeout(r,Math.max(0,1500-(Date.now()-opened))));
 const data=new URLSearchParams(new FormData(f));data.set('id',f.dataset.id);
 const c=new AbortController(),t=setTimeout(()=>c.abort(),45000);
 const r=await fetch(SIGNUP,{method:'POST',body:data,signal:c.signal});const j=await r.json();clearTimeout(t);if(!j.ok)throw Error(j.why);
-$('dm').textContent=k==='join'?'You’re on the list. We’ll reach out about the next step.':'Your message is in. We’ll be in touch about the next step.';
+$('dm').textContent='Your message is in. We’ll be in touch about the next step.';
 f.reset();delete f.dataset.id;sync();f.hidden=true;$('done').hidden=false;$('dt').textContent='You’re in';dlg.scrollTop=0;$('done').querySelector('h3').focus()}
 catch(err){bad.innerHTML='That didn’t go through, but your answers are still here. Please try again, or call us at <a href="tel:+15619719512">(561) 971-9512</a>.';bad.hidden=false;bad.scrollIntoView({block:'center'})}
 finally{busy=false;go.disabled=false;go.textContent=label}})});

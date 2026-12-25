@@ -63,6 +63,7 @@ ARROW = f'<span class="arr">{icon("arrow-ur")}</span>'
 
 NAV = [
     ("home", "index.html", "Home"),
+    ("business", "business.html", "Business"),
     ("solutions", "solutions.html", "Solutions"),
     ("work", "work.html", "Work"),
     ("consulting", "consulting.html", "Consulting"),
@@ -172,6 +173,8 @@ def footer():
       <div>
         <h4>Explore</h4>
         <ul>
+          <li><a href="index.html">TruTech Futures</a></li>
+          <li><a href="business.html">Business services</a></li>
           <li><a href="solutions.html">Solutions</a></li>
           <li><a href="solutions.html#plans">Plans &amp; pricing</a></li>
           <li><a href="shop.html">Shop</a></li>
@@ -240,6 +243,9 @@ def build():
         out = head(title, desc, nav) + header(nav) + '<main id="main">\n' + body + "</main>\n" + footer()
         (ROOT / src.name).write_text(out)
         print("built", src.name)
+    # The TruTech Futures homepage has its own design, so it is copied as is.
+    (ROOT / "index.html").write_text((ROOT / "_src" / "home" / "index.html").read_text())
+    print("built index.html (TruTech Futures home)")
 
 if __name__ == "__main__":
     build()

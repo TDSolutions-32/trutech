@@ -1,483 +1,174 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.classList.add("js");try{if(sessionStorage.getItem("tt-wipe")){document.documentElement.classList.add("entering");sessionStorage.removeItem("tt-wipe")}}catch(e){}</script>
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Truly Digital Solutions · Websites, Care Plans & Gov-Ready Tech · Jacksonville, NC</title>
-<meta name="description" content="Truly Digital Solutions (TruTech) builds affordable, search-optimized websites and keeps them running with monthly care plans, backed by government-ready security, HIPAA readiness and CMMC guidance. Jacksonville, NC and nationwide.">
-<meta name="theme-color" content="#0B0F12">
-<meta property="og:title" content="Truly Digital Solutions · Websites, Care Plans & Gov-Ready Tech · Jacksonville, NC">
-<meta property="og:description" content="Truly Digital Solutions (TruTech) builds affordable, search-optimized websites and keeps them running with monthly care plans, backed by government-ready security, HIPAA readiness and CMMC guidance. Jacksonville, NC and nationwide.">
-<meta property="og:image" content="assets/logo.webp">
-<meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=0d037758">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Truly Digital Solutions, LLC","alternateName":"TruTech","url":"https://trutech.us","logo":"https://trutech.us/assets/logo.webp","email":"TDSolutions@trutech.us","telephone":"+1-561-971-9512","address":{"@type":"PostalAddress","addressLocality":"Jacksonville","addressRegion":"NC","postalCode":"28546","addressCountry":"US"},"areaServed":"United States","sameAs":["https://www.facebook.com/profile.php?id=61566623883191"],
-"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday"],"opens":"10:00","closes":"17:00"}]}
-</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TruTech Futures · Free Tech Skills for Onslow County Youth · Jacksonville, NC</title>
+<meta name="theme-color" content="#073b40">
+<link rel="canonical" href="https://trutech.us/">
+<meta property="og:title" content="TruTech Futures: Give a kid a shot. Watch what they build.">
+<meta property="og:description" content="Free tech skills, mentors and Launch Grants for young people ages 12 to 28 in Onslow County, North Carolina.">
+<meta property="og:url" content="https://trutech.us/"><meta property="og:type" content="website">
+<meta property="og:image" content="https://trutech.us/assets/logo.webp">
+<meta name="description" content="Free tech skills, mentors and Launch Grants for young people ages 12 to 28 in Onslow County, North Carolina.">
+<link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--deep:#073b40;--teal:#0e8c8e;--bright:#30cac9;--tint:#e8f8f8;--gold:#f5b52e;--ink:#17282b;--char:#2b2f33;--w:min(1200px,100% - 40px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.04;margin:0;text-wrap:balance}h2{font-size:clamp(34px,5vw,58px);font-weight:800;letter-spacing:-.02em}h3{font-size:25px;font-weight:800}
+p{margin:0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%}section{padding:clamp(64px,9vw,120px) 0}.in{width:var(--w);margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 28px;border-radius:99px;border:0;background:var(--gold);color:#1c1503;font:700 17px Figtree,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px #0003}.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:99;background:#fff;padding:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
-<body data-page="home">
+<body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="wipe" aria-hidden="true"><img src="assets/logo-sm.webp" alt="" width="72" height="79"></div>
-<header class="site-header dark">
-  <div class="wrap">
-    <div class="nav">
-      <a class="brand" href="index.html" aria-label="Truly Digital Solutions home">
-        <img src="assets/logo-sm.webp" alt="" width="38" height="42">
-        <span class="brand-txt"><b>Truly Digital</b><span>Solutions · TruTech</span></span>
-      </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="solutions.html">Solutions</a>
-        <a href="work.html">Work</a>
-        <a href="consulting.html">Consulting</a>
-        <a href="shop.html">Shop</a>
-        <a href="about.html">About</a>
-        <a href="government.html">Government</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <div class="nav-cta">
-        <a class="btn" href="contact.html#audit" data-magnetic>Free site audit <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-        <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
-      </div>
-    </div>
-  </div>
-</header>
-<div class="mobile-menu dark" id="mobile-menu" aria-hidden="true">
-  <nav aria-label="Mobile">
-      <a href="index.html"><small>01</small>Home</a>
-      <a href="solutions.html"><small>02</small>Solutions</a>
-      <a href="work.html"><small>03</small>Work</a>
-      <a href="consulting.html"><small>04</small>Consulting</a>
-      <a href="shop.html"><small>05</small>Shop</a>
-      <a href="about.html"><small>06</small>About</a>
-      <a href="government.html"><small>07</small>Government</a>
-      <a href="contact.html"><small>08</small>Contact</a>
-  </nav>
-  <div class="mm-foot">
-    <a href="tel:+15619719512">(561) 971-9512</a>
-    <a href="mailto:TDSolutions@trutech.us">TDSolutions@trutech.us</a>
-    <span>Jacksonville, NC 28546</span>
-  </div>
-</div>
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff}
+header .in{display:flex;align-items:center;gap:28px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;font:800 21px Gabarito,sans-serif;text-decoration:none;margin-right:auto}.brand img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:12px;padding:4px}
+nav{display:flex;align-items:center;gap:26px}nav a:not(.btn){text-decoration:none;font-weight:600;font-size:16px;padding:12px 0}nav a:not(.btn):hover{color:var(--gold)}nav .btn{min-height:44px;padding:8px 22px;font-size:16px}
+#mb{display:none;width:48px;height:48px;border:0;border-radius:12px;background:#ffffff1f;color:#fff;cursor:pointer}
+@media(max-width:900px){#mb{display:grid;place-items:center}nav{display:none;position:absolute;inset:72px 0 auto;background:var(--deep);flex-direction:column;align-items:stretch;gap:0;padding:8px 20px 24px;box-shadow:0 20px 30px #0005}nav.open{display:flex}nav a:not(.btn){padding:15px 0;font-size:20px;border-bottom:1px solid #ffffff26}nav .btn{margin-top:18px;min-height:54px}}
+</style>
+<header><div class="in">
+<a class="brand" href="#top"><img src="assets/logo-sm.webp" alt="" width="44" height="44">TruTech Futures</a>
+<button id="mb" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<nav id="nav"><a href="#why">Why it matters</a><a href="#programs">Programs</a><a href="#community">Community</a><a href="#business">Our tech services</a><a href="#contact">Contact</a><a class="btn" href="#help">Get involved</a></nav>
+</div></header>
 <main id="main">
-<section class="hero dark" aria-labelledby="hero-h">
-  <div class="hero-grid-bg" aria-hidden="true"></div>
-  <div class="wrap hero-inner">
-    <div>
-      <div class="status" data-status data-reveal><i></i><span>Checking hours…</span></div>
-      <h1 id="hero-h" data-split data-delay=".1">Stop chasing leads.<br><span class="glowtext">Start generating</span><br><span class="glowtext">revenue.</span></h1>
-      <p class="lead" data-reveal style="--d:.35s">Expand your reach and optimize your brand. Truly Digital Solutions builds fast, search-optimized websites and keeps them running with affordable care plans — backed by government-ready security for businesses that serve agencies, healthcare and the public.</p>
-      <div class="hero-ctas" data-reveal style="--d:.45s">
-        <a class="btn" href="contact.html#audit" data-magnetic>Get my free site audit <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-        <a class="btn ghost" href="work.html">See our work <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-      </div>
-      <div class="hero-meta" data-reveal style="--d:.55s">
-        <div><b><small style="font-size:.5em;color:var(--fg-soft)">from </small>$499</b><span>One-time setup</span></div>
-        <div><b>~1 wk</b><span>To go live</span></div>
-        <div><b>$45<small style="font-size:.5em;color:var(--fg-soft)">/mo</small></b><span>Care plans from</span></div>
-      </div>
-    </div>
-    <div class="reactor" aria-hidden="true" data-reveal="scale" style="--d:.2s">
-      <canvas></canvas>
-      <div class="orbit"></div>
-      <div class="orbit o2"></div>
-      <div class="logo-3d"><img src="assets/logo.webp" alt="" width="823" height="900" fetchpriority="high"></div>
-      <div class="tag t1"><i></i>SSL · 256-bit HTTPS</div>
-      <div class="tag t2"><i></i>HIPAA-ready · Security-first</div>
-      <div class="tag t3"><i></i>SAM.gov registered</div>
-    </div>
-  </div>
-  <div class="scroll-cue" aria-hidden="true"><i></i>Scroll</div>
-</section>
+<style>
+.hero{background:radial-gradient(circle at 74% 52%,#14a0a0 0,#0b6a6e 34%,var(--deep) 72%);color:#fff;padding:0;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;min-height:min(780px,calc(100vh - 72px))}
+.say{align-self:center;padding:56px 0}h1{font-size:clamp(46px,7vw,92px);font-weight:900;letter-spacing:-.03em;line-height:.95}
+.say p{font-size:clamp(18px,1.6vw,21px);margin:26px 0 32px;max-width:32em;color:#e0f5f4}.row{display:flex;flex-wrap:wrap;gap:14px}
+.stage{position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding-top:32px}
+.fig{position:relative;flex:1;min-height:440px}.fig::after{content:"";position:absolute;left:12%;right:12%;bottom:0;height:52px;border-radius:50%;background:radial-gradient(#7ff5ee,#30cac900 70%)}
+.fig img{position:absolute;z-index:1;bottom:12px;left:50%;height:calc(100% - 12px);width:auto;max-width:none;transform-origin:50% 100%;filter:drop-shadow(0 18px 22px #0006)}
+.grow{padding:18px 0 34px;text-align:center;font-weight:600}.grow label{display:block;font-size:18px;min-height:29px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:min(420px,100%);height:44px;background:none;cursor:grab;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:#ffffff4d}input[type=range]::-moz-range-track{height:10px;border-radius:9px;background:#ffffff4d}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-12px;border-radius:50%;background:var(--gold);border:4px solid #fff;box-shadow:0 4px 12px #0006}input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--gold);border:4px solid #fff}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr);min-height:0;gap:0}.say{padding:44px 0 0}.fig{min-height:0;height:min(400px,62vh);flex:none}}
+</style>
+<section class="hero" id="top"><div class="in">
+<div class="say"><h1>Give a kid a shot. Watch what they build.</h1>
+<p>TruTech Futures gives young people ages 12 to 28 in Onslow County free tech skills, a mentor, and small grants to get started.</p>
+<div class="row"><a class="btn" href="#help" data-go="sponsor">Sponsor a student</a><a class="btn line" href="#help" data-go="join">Join the program</a></div></div>
+<div class="stage"><div class="fig"><img id="kid" src="assets/jabari-kid.webp" width="452" height="1150" alt="Jabari, a smiling cartoon boy in a mustard hoodie, holding a robot made of cardboard"><img id="grown" src="assets/jabari-grown.webp" width="474" height="1150" alt="Jabari grown up, in a blazer, holding the finished robot" style="opacity:0"></div>
+<div class="grow"><label for="age" id="agel">Slide to see Jabari grow up</label><input type="range" id="age" min="0" max="100" value="0"></div></div>
+</div></section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span>Web Design</span><span>Website Care Plans</span><span>Search Optimization</span><span>Government-Ready Tech</span><span>Cybersecurity</span><span>HIPAA Readiness</span><span>CMMC Guidance</span><span>Hosting &amp; Security</span><span>Reputation Management</span>
-    <span>Web Design</span><span>Website Care Plans</span><span>Search Optimization</span><span>Government-Ready Tech</span><span>Cybersecurity</span><span>HIPAA Readiness</span><span>CMMC Guidance</span><span>Hosting &amp; Security</span><span>Reputation Management</span>
-  </div>
-</div>
+<style>
+.why{background:var(--gold);color:#1c1503}.why .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(36px,6vw,90px);align-items:center}
+.why p{margin-top:22px;font-size:19px}.bars{display:grid;gap:22px}.bar b{display:flex;justify-content:space-between;gap:12px;font-size:18px;margin-bottom:8px}.bar b span:last-child{font:900 clamp(26px,3.4vw,40px)/1 Gabarito,sans-serif}
+.track{height:58px;border-radius:14px;background:#1c150314;overflow:hidden}.track i{display:block;height:100%;border-radius:14px;background:#1c1503}.nc i{background:#b3261e}
+.gap{font:900 clamp(54px,8vw,104px)/.95 Gabarito,sans-serif;letter-spacing:-.04em}.gap small{display:block;font:600 19px/1.4 Figtree,sans-serif;letter-spacing:0;margin-top:8px}.src{font-size:14px!important;line-height:1.5}
+@media(max-width:900px){.why .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="why" id="why"><div class="in">
+<div><h2>Last in funding. Last in effort. Never last in talent.</h2>
+<p>A 2026 national report ranks North Carolina last in the country for what it spends on each student, and last for how much of its economy goes to public schools.</p>
+<p>We can’t fix a state budget. We can put a laptop, a skill and a mentor in front of a young person right here at home.</p></div>
+<div class="bars"><div class="gap">$6,327<small>less for each North Carolina student than the national average</small></div>
+<div class="bar"><b><span>National average</span><span>$19,249</span></b><div class="track"><i style="width:100%"></i></div></div>
+<div class="bar nc"><b><span>North Carolina</span><span>$12,922</span></b><div class="track"><i style="width:67.1%"></i></div></div>
+<p class="src">Per-student funding, 2023-24, adjusted for regional costs. Source: Education Law Center, Making the Grade 2026, as reported by the NC Department of Public Instruction. The state passed a budget in 2026 that raised school funding; it is not in these figures.</p></div>
+</div></section>
 
-<!-- Why -->
-<section class="section" aria-labelledby="why-h">
-  <div class="wrap">
-    <div class="head split">
-      <div class="stack">
-        <span class="eyebrow">Why Truly Digital</span>
-        <h2 id="why-h" data-split>A professional web presence shouldn't break the bank.</h2>
-      </div>
-      <p class="lead" data-reveal>You have a lot on your plate and a limited budget. We deliver simple, functional, beautiful sites that do real work for your business — without agency pricing.</p>
-    </div>
-    <div class="bento" data-stagger>
-      <article class="card spot hover b1 feature">
-        <div style="display:flex;justify-content:space-between;align-items:start"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="num">01</span></div>
-        <h3>Save time</h3>
-        <p>Many owners try to build a website themselves and lose weeks figuring it out. Delegate it to professionals and get back to running your business.</p>
-        <div class="foot"><span class="mono" style="color:#9AA6AE">Go live in as little as</span><div class="big-stat" style="margin-top:.5rem">1 week</div></div>
-        <svg class="spark" viewBox="0 0 200 200" fill="none" aria-hidden="true"><circle cx="100" cy="100" r="80" stroke="#30CAC9" stroke-opacity=".3"/><circle cx="100" cy="100" r="55" stroke="#30CAC9" stroke-opacity=".2" stroke-dasharray="4 6"/><circle cx="100" cy="100" r="30" stroke="#30CAC9" stroke-opacity=".4"/></svg>
-      </article>
-      <article class="card spot hover b2">
-        <div style="display:flex;justify-content:space-between;align-items:start"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h13v4"/><path d="M3 7v11a2 2 0 0 0 2 2h15V9H5a2 2 0 0 1-2-2Z"/><circle cx="16" cy="14.5" r="1.2"/></svg></span><span class="num">02</span></div>
-        <h3>Save money</h3>
-        <p>You don't need a loan for a modern web presence. Our prices are a fraction of what other design firms charge.</p>
-        <div class="foot"><span class="mono muted">One-time setup · others charge $2k–$15k</span><div class="big-stat" style="margin-top:.5rem"><small style="margin:0 .15em 0 0">from</small>$499</div></div>
-      </article>
-      <article class="card spot hover b3">
-        <div style="display:flex;justify-content:space-between;align-items:start"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span><span class="num">03</span></div>
-        <h3>Look professional</h3>
-        <p>People judge a book by its cover. An outdated or DIY site quietly costs you clients — a professional one earns trust on first look.</p>
-        <ul class="foot meta-row"><li class="chip">Modern design</li><li class="chip">SSL secured</li><li class="chip">Fast</li></ul>
-      </article>
-      <article class="card spot hover b4">
-        <div style="display:flex;justify-content:space-between;align-items:start"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span class="num">04</span></div>
-        <h3>Grow your business</h3>
-        <p>Our websites don't just look great — they're built to grow you. Search-optimized structure, clear calls to action and real-time analytics help you attract and convert more customers online.</p>
-        <ul class="foot meta-row"><li class="chip">SEO built in</li><li class="chip">Real-time analytics</li><li class="chip">Mobile-first</li><li class="chip">Lead capture</li></ul>
-      </article>
-    </div>
-  </div>
-</section>
+<style>
+.prog .in>p{margin-top:18px;font-size:19px}.pg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:46px}
+.pg article{grid-column:span 2;border-radius:28px;padding:32px;background:var(--tint);display:flex;flex-direction:column;gap:12px;min-height:270px}.pg article:nth-child(-n+2){grid-column:span 3;min-height:310px}
+.pg article:nth-child(1){background:var(--deep);color:#fff}.pg article:nth-child(2){background:var(--teal);color:#fff}.pg article:nth-child(5){background:#fdeec8}
+.pg svg{width:56px;height:56px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.pg b{margin-top:auto;padding-top:14px;font-size:16px}.pg article:nth-child(-n+2) h3{font-size:34px}
+@media(max-width:900px){.pg article,.pg article:nth-child(-n+2){grid-column:1/-1;min-height:0;padding:26px}}
+</style>
+<section class="prog" id="programs"><div class="in"><h2>Five ways we open the door</h2><p>Every program is free for the young people in it.</p>
+<div class="pg">
+<article><svg viewBox="0 0 56 56"><rect x="8" y="10" width="40" height="27" rx="4"/><path d="M4 46h48M22 19l-6 5 6 5M34 19l6 5-6 5"/></svg><h3>Tech Ready</h3><p>Hands-on workshops in computer basics, cybersecurity, web design and AI tools.</p><b>2027 goal: 6 workshops, 60 students</b></article>
+<article><svg viewBox="0 0 56 56"><circle cx="19" cy="18" r="8"/><circle cx="39" cy="22" r="6"/><path d="M5 46c0-9 6-15 14-15s14 6 14 15M35 34c9-2 16 4 16 12"/></svg><h3>Future Leaders</h3><p>A mentor, résumé help, mock interviews and job shadowing with local businesses.</p><b>2027 goal: 20 students matched</b></article>
+<article><svg viewBox="0 0 56 56"><path d="M28 6c10 6 13 16 11 27H17C15 22 18 12 28 6zM17 27l-9 9 9 3M39 27l9 9-9 3M24 42l4 9 4-9"/><circle cx="28" cy="21" r="4"/></svg><h3>Launch Grants</h3><p>$250 to $1,000 for a laptop, a certification exam, school costs or job-ready tools.</p><b>2027 goal: 8 to 10 grants</b></article>
+<article><svg viewBox="0 0 56 56"><path d="M10 34v-6a18 18 0 0136 0v6"/><rect x="6" y="32" width="10" height="15" rx="4"/><rect x="40" y="32" width="10" height="15" rx="4"/></svg><h3>Fun Fridays and Community Beats</h3><p>Free DJ’d youth events with a short skills or career talk built in.</p><b>2027 goal: 12 events</b></article>
+<article><svg viewBox="0 0 56 56"><path d="M28 48S6 35 6 20a11 11 0 0122-3 11 11 0 0122 3c0 15-22 28-22 28z"/></svg><h3>Nonprofit Tech Assist</h3><p>Free websites, portals and IT setup for groups that serve young people.</p><b>2027 goal: 4 organizations</b></article>
+</div></div></section>
 
-<!-- Work -->
-<section class="section dark" aria-labelledby="work-h">
-  <div class="wrap">
-    <div class="head split">
-      <div class="stack">
-        <span class="eyebrow">Selected work · Regional service providers</span>
-        <h2 id="work-h" data-split>Capture more<br>online inquiries.</h2>
-      </div>
-      <p class="lead" data-reveal>From zero online presence to trust-building storefronts — and full redesigns for brands that outgrew their templates.</p>
-    </div>
-    <div class="cases">
-      <article class="case" data-reveal>
-        <div class="case-media">
-          <div class="browser"><i></i><i></i><i></i><span>rapturereadyhomecare · Jacksonville, NC</span></div>
-          <img src="assets/rapture.webp" alt="Rapture Ready Home Care website homepage" loading="lazy" width="1600" height="801">
-        </div>
-        <div class="case-body">
-          <ul class="meta-row"><li class="chip">In-home senior care</li><li class="chip">Jacksonville, NC</li></ul>
-          <h3>Rapture Ready Home Care</h3>
-          <p class="muted">Instant credibility through transparent caregiver screening and prominent NPI and insurance verification — plus a direct "Request Care" pathway for families under stress.</p>
-          <ul class="outcomes">
-            <li><b>Efficiency</b><span>NPI and insurance details on-site pre-qualify leads and cut screening calls.</span></li>
-            <li><b>Positioning</b><span>From local agency to community hub — Nurses Corner, senior events, Tech Savvy.</span></li>
-            <li><b>Conversion</b><span>A frictionless "Request Care" path fast-tracks intake.</span></li>
-          </ul>
-          <div class="case-links">
-            <a class="link-arrow" href="work.html#rapture">Read case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="link-arrow" href="assets/rapture-ready-case-study.pdf" target="_blank" rel="noopener">PDF <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M9 14h6M9 17h4"/></svg></a>
-          </div>
-        </div>
-      </article>
-      <article class="case" data-reveal>
-        <div class="case-media">
-          <div class="browser"><i></i><i></i><i></i><span>faithfulrides · Jacksonville, NC</span></div>
-          <img src="assets/faithful.webp" alt="Faithful Rides LLC website homepage" loading="lazy" width="1600" height="794">
-        </div>
-        <div class="case-body">
-          <ul class="meta-row"><li class="chip">NEMT services</li><li class="chip">Veteran-owned</li></ul>
-          <h3>Faithful Rides LLC</h3>
-          <p class="muted">An authoritative digital "front door" that puts their veteran-owned, family-operated identity and verified testimonials up front — replacing uncertainty with trust.</p>
-          <ul class="outcomes">
-            <li><b>Efficiency</b><span>Inquiries pre-screened by service area before reaching staff.</span></li>
-            <li><b>Positioning</b><span>A trusted, HIPAA-aware expert hub in the local care ecosystem.</span></li>
-            <li><b>Experience</b><span>24/7 digital intake for busy families and care managers.</span></li>
-          </ul>
-          <div class="case-links">
-            <a class="link-arrow" href="work.html#faithful">Read case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="link-arrow" href="assets/faithful-rides-case-study.pdf" target="_blank" rel="noopener">PDF <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z"/><path d="M14 3v6h6M9 14h6M9 17h4"/></svg></a>
-          </div>
-        </div>
-      </article>
-      <div class="mini-cases" data-stagger>
-        <a class="mini-case" href="work.html#just4kids">
-          <div class="frame"><img src="assets/j4k-after.webp" alt="Redesigned Just 4 Kids Drop-In Child Care homepage" loading="lazy" width="1600" height="800"></div>
-          <div class="body"><div><ul class="meta-row"><li class="chip">Redesign</li><li class="chip">Child care</li></ul><h3>Just 4 Kids Drop-In Child Care</h3></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>
-        </a>
-        <a class="mini-case" href="work.html#flybodies">
-          <div class="frame"><img src="assets/fb-disciplines.webp" alt="Redesigned Fly Bodies Fitness site showing the Four ways to fly class panel" loading="lazy" width="1600" height="800"></div>
-          <div class="body"><div><ul class="meta-row"><li class="chip">Redesign</li><li class="chip">Fitness studio</li></ul><h3>Fly Bodies Fitness</h3></div><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></div>
-        </a>
-      </div>
-      <article class="case yours" data-reveal>
-        <div class="case-body">
-          <div class="stack" style="--stack:.6rem">
-            <span class="eyebrow">Your business here</span>
-            <h3>Request your free 15-minute<br>technical site audit.</h3>
-          </div>
-          <a class="btn" href="contact.html#audit" data-magnetic>Request now <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
+<style>
+.help{background:var(--deep);color:#fff}.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:40px 0 18px}
+.tabs button{min-height:64px;border:0;border-radius:18px;background:#ffffff1a;color:#fff;font:700 18px Figtree,sans-serif;cursor:pointer;padding:10px}.tabs button:hover{background:#ffffff2e}.tabs [aria-selected=true]{background:var(--gold);color:#1c1503}
+.pane{background:#fff;color:var(--ink);border-radius:32px;padding:clamp(26px,4.5vw,56px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}.pane[hidden]{display:none}
+.pane h3{font-size:clamp(28px,3.4vw,42px)}.pane p{margin:16px 0 24px}.pane ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}.pane li{padding-left:36px;position:relative}.pane li::before{content:"";position:absolute;left:2px;top:4px;width:9px;height:16px;border:solid var(--teal);border-width:0 4px 4px 0;transform:rotate(42deg)}
+.calc{background:var(--tint);border-radius:24px;padding:28px;text-align:center}.step{display:flex;align-items:center;justify-content:center;gap:18px;margin:12px 0}.step button{width:54px;height:54px;border-radius:50%;border:0;background:var(--teal);color:#fff;font:700 28px/1 Figtree;cursor:pointer}.step output{font:900 76px/1 Gabarito,sans-serif;min-width:96px}
+.calc strong{display:block;font:800 30px/1.2 Gabarito,sans-serif}.lv{border-top:2px solid #cfe6e6;margin-top:20px;padding-top:16px;display:grid;gap:8px;text-align:left}.lv div{display:flex;justify-content:space-between;gap:12px;font-size:16px}.lv b{white-space:nowrap}.fine{font-size:15px!important;color:#4b5b5e;margin-bottom:0!important}
+@media(max-width:900px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.pane{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="help" id="help"><div class="in"><h2>How do you want to help?</h2>
+<div class="tabs" role="tablist" aria-label="Ways to get involved"><button role="tab" id="t-sponsor" aria-controls="sponsor">Sponsor</button><button role="tab" id="t-mentor" aria-controls="mentor">Mentor</button><button role="tab" id="t-hire" aria-controls="hire">Hire or host</button><button role="tab" id="t-join" aria-controls="join">I’m a student</button></div>
+<div class="pane" role="tabpanel" id="sponsor" aria-labelledby="t-sponsor"><div><h3>$12 a month sponsors one student for a year</h3><p>It covers a seat in a Tech Ready workshop, and the rest goes to Launch Grants. Our first goal is 27 students by January 31, 2027.</p><a class="btn" data-form="support" href="https://airtable.com/appjHvuB388vCbOqX/pagpfHaU4dxn1iagH/form">Sponsor a student</a>
+<p class="fine" style="margin-top:22px">Gifts are made to One Step Transitional Home Ministry, Inc., which sends your tax receipt and keeps 7% to manage the fund. To give by check, write “TruTech Futures” in the memo. Students are chosen by a committee, so sponsors can’t pick a specific young person.</p></div>
+<div class="calc"><span>Students you’ll sponsor</span><div class="step"><button id="less" aria-label="One fewer student">−</button><output id="n" aria-live="polite">1</output><button id="more" aria-label="One more student">+</button></div><strong id="mo">$12 a month</strong><span id="yr">or $144 for the year</span>
+<div class="lv"><div><span>Sponsor a workshop for about 10 students</span><b>$1,076</b></div><div><span>Business: 10 students for a year</span><b>$1,440</b></div></div></div></div>
+<div class="pane" role="tabpanel" id="mentor" aria-labelledby="t-mentor" hidden><div><h3>Be the person who says “you can do this”</h3><p>You don’t have to work in tech. If you’ve built a career, a trade or a business, a young person here needs to hear how.</p><a class="btn" data-form="support" href="https://airtable.com/appjHvuB388vCbOqX/pagpfHaU4dxn1iagH/form">Become a mentor</a></div><ul><li>Share what you know, one on one or in a group</li><li>Help with résumés and practice interviews</li><li>Let a student shadow you at work</li><li>Adults who work with minors complete a background check first</li></ul></div>
+<div class="pane" role="tabpanel" id="hire" aria-labelledby="t-hire" hidden><div><h3>Open a door at your business</h3><p>Host a student for a day, offer a paid internship, or hire someone who’s ready to work.</p><a class="btn" data-form="support" href="https://airtable.com/appjHvuB388vCbOqX/pagpfHaU4dxn1iagH/form">Offer an opportunity</a></div><ul><li>Job shadow days</li><li>Paid internships</li><li>Entry-level jobs</li><li>Donated laptops, software, supplies or space</li></ul></div>
+<div class="pane" role="tabpanel" id="join" aria-labelledby="t-join" hidden><div><h3>You belong here. Beginners welcome.</h3><p>If you’re 12 to 28 and live or go to school in Onslow County, tell us what you want to learn. Under 18? Ask a parent or guardian to sign you up.</p><a class="btn" data-form="join" href="https://airtable.com/appjHvuB388vCbOqX/pagWAQXG6NTTNZ9F6/form">Sign up free</a></div><ul><li>No experience needed</li><li>No computer? Tell us when you sign up</li><li>Foster youth, cadets and students in under-resourced schools get priority</li><li>You can also sign up at One Step Transitional Home Ministry in Jacksonville</li></ul></div>
+</div></section>
 
-<!-- Solutions -->
-<section class="section" aria-labelledby="sol-h">
-  <div class="wrap">
-    <div class="head split">
-      <div class="stack">
-        <span class="eyebrow">What we do</span>
-        <h2 id="sol-h" data-split>Websites first.<br>Government-ready always.</h2>
-      </div>
-      <p class="lead" data-reveal>Our core is simple: a website that wins customers and a care plan that keeps it fast, secure and current. Our edge is what most web shops can't offer — security, HIPAA readiness and CMMC guidance from a SAM.gov-registered firm. Add-ons are there when our clients need more.</p>
-    </div>
-    <div class="svc-list" data-stagger>
-      <a class="svc" href="solutions.html#plans"><span class="num">01<small>Core</small></span><h3>Websites that win customers</h3><p>Custom, mobile-first sites with SEO, copywriting and a free design demo. From $499.</p><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-      <a class="svc" href="solutions.html#care"><span class="num">02<small>Core</small></span><h3>Website care plans</h3><p>Hosting, your domain, backups, security updates and monthly edits. From $45 a month.</p><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-      <a class="svc" href="government.html"><span class="num">03<small>Our edge</small></span><h3>Government-ready tech</h3><p>SAM.gov-registered partner for contract-ready websites, capability statements and bid readiness.</p><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-      <a class="svc" href="solutions.html#security"><span class="num">04<small>Our edge</small></span><h3>Security &amp; HIPAA compliance</h3><p>Security assessments, HIPAA risk analysis, CMMC readiness guidance and HIPAA-ready hosting. From $299.</p><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-      <a class="svc" href="solutions.html#pricing"><span class="num">05<small>Add-on</small></span><h3>Reputation management</h3><p>Monitor reviews, invite every customer to share feedback and grow your 5-star rating. $19 a month.</p><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-      <a class="svc" href="consulting.html"><span class="num">06<small>Add-on</small></span><h3>Consulting &amp; business guidance</h3><p>Formation, financial planning and L.I.F.E. Coaching for our clients. $75 an hour or $100 a month.</p><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-    </div>
-  </div>
-</section>
+<style>
+.com .in>p{margin-top:18px;font-size:19px}.list{margin-top:44px;border-top:3px solid var(--ink)}.list div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:10px 40px;padding:30px 0;border-bottom:1px solid #b9cccc;align-items:baseline}.list h3{font-size:clamp(25px,3vw,36px)}
+.foun{margin-top:56px;background:#fdeec8;border-radius:32px;padding:clamp(28px,5vw,60px)}.foun p{font:800 clamp(25px,3.2vw,40px)/1.2 Gabarito,sans-serif;max-width:26em}.foun span{display:block;margin-top:20px;font-weight:600}
+@media(max-width:700px){.list div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="com" id="community"><div class="in"><h2>We were already showing up</h2><p>TruTech Futures grew out of work we’ve been doing in Onslow County for free.</p>
+<div class="list"><div><h3>Boys &amp; Girls Club</h3><p>DJing Fun Fridays for club members at the Boys &amp; Girls Club of Southeastern NC.</p></div><div><h3>CJROTC cadets</h3><p>Building an online portal that helps cadets and their instructors stay organized.</p></div><div><h3>One Step Transitional Home Ministry</h3><p>Supporting the ministry that helps young adults, including those aging out of foster care, build a stable life. Today it’s our fiscal sponsor.</p></div></div>
+<div class="foun"><p>TruTech Futures was founded by Noël Bryant, a U.S. Army veteran, DJ and mostly self-taught technologist who had people around her saying “go for it.” Now it’s our turn to say it.</p><span>Noël Bryant, founder of TruTech Futures and CEO of Truly Digital Solutions</span></div>
+</div></section>
 
-<!-- Process -->
-<section class="section dark" aria-labelledby="proc-h">
-  <div class="wrap process">
-    <div class="process-sticky stack">
-      <span class="eyebrow">How it works</span>
-      <h2 id="proc-h" data-split style="font-size:var(--fs-h2)">As easy as<br>1, 2, 3.</h2>
-      <p class="lead" data-reveal>You're a few small steps away from growing your business online — and every project starts with a free design demo.</p>
-      <div data-reveal><a class="btn" href="contact.html" data-magnetic>Get started now <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
-    </div>
-    <div class="steps">
-      <span class="progress" aria-hidden="true"></span>
-      <div class="step" data-reveal>
-        <span class="step-dot">01</span>
-        <div class="card">
-          <h3>Tell us about your business</h3>
-          <p>We can begin designing your website in as little as 24 hours. All we need are a few details:</p>
-          <ul class="ticks"><li>Your business name</li><li>A brief description of your company</li><li>Core products and services</li></ul>
-        </div>
-      </div>
-      <div class="step" data-reveal>
-        <span class="step-dot">02</span>
-        <div class="card">
-          <h3>We position your business for growth</h3>
-          <p>End-to-end solutions that bridge the gap between initial setup and enterprise execution — turnkey formation, financial strategy, cybersecurity and scalable IT, built on a compliant foundation from day one.</p>
-        </div>
-      </div>
-      <div class="step" data-reveal>
-        <span class="step-dot">03</span>
-        <div class="card">
-          <h3>Review your site and go live</h3>
-          <p>Approve the design and we'll finalize content, connect your domain and publish. Then we keep going — monthly updates, hosting and security to keep you fast, current and safe from hackers.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<style>
+.biz{background:var(--char);color:#fff}.biz .top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 60px;align-items:end}.biz .top p{color:#d9e2e3;font-size:19px}
+.sv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:44px 0 34px}.sv a{background:#3a4046;border-radius:24px;padding:28px 24px;text-decoration:none;display:flex;flex-direction:column;gap:10px;min-height:250px;transition:background .2s,transform .2s}.sv a:hover{background:var(--teal);transform:translateY(-4px)}.sv p{font-size:16px;color:#e4eaeb}.sv b{margin-top:auto;font:800 24px Gabarito,sans-serif;color:#7ff0ec}.sv a:hover b{color:#fff}
+.biz .more{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:28px;font-weight:600}.biz .more a{padding:10px 0}
+@media(max-width:1000px){.sv{grid-template-columns:repeat(2,minmax(0,1fr))}.biz .top{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.sv{grid-template-columns:minmax(0,1fr)}.sv a{min-height:0}}
+</style>
+<section class="biz" id="business"><div class="in"><div class="top"><h2>And here’s what we do for a living</h2><p>Truly Digital Solutions builds and protects websites for small businesses, healthcare and government work, right here in Jacksonville, NC.</p></div>
+<div class="sv"><a href="solutions.html#pricing"><h3>Websites</h3><p>A fast, mobile-friendly site that brings in customers. Live in about a week.</p><b>From $499</b></a><a href="solutions.html#care"><h3>Care plans</h3><p>Hosting, security updates, backups and edits, handled for you.</p><b>From $45 a month</b></a><a href="solutions.html#security"><h3>Security</h3><p>Cybersecurity and HIPAA readiness, explained in plain English.</p><b>See how it works</b></a><a href="government.html"><h3>Government</h3><p>SAM.gov registered, with security-first tech and CMMC guidance.</p><b>See our capabilities</b></a></div>
+<a class="btn" href="contact.html#audit">Get a free site audit</a>
+<div class="more"><a href="business.html">All services and pricing</a><a href="work.html">See our work</a><a href="consulting.html">Consulting</a><a href="shop.html">Shop</a><a href="about.html">About the company</a></div>
+<p style="margin-top:22px;font-size:15px;color:#c3cdce">Truly Digital Solutions is a separate business. Donations to TruTech Futures don’t pay its bills.</p></div></section>
 
-<!-- Examples -->
-<section class="section" aria-labelledby="ex-h" style="padding-bottom:calc(var(--section) - 1.5rem)">
-  <div class="wrap">
-    <div class="head split" style="align-items:end">
-      <div class="stack">
-        <span class="eyebrow">Website examples</span>
-        <h2 id="ex-h" data-split>Designed for every kind of local business.</h2>
-      </div>
-      <div class="gallery-ctrl" style="justify-self:end" data-reveal>
-        <button class="round" data-prev aria-label="Previous examples"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
-        <button class="round" data-next aria-label="Next examples"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      </div>
-    </div>
-  </div>
-  <div class="gallery">
-    <div class="gallery-track" data-lenis-prevent tabindex="0" aria-label="Website examples, scroll horizontally">
-      <figure class="shot"><div class="frame"><img src="assets/ex-eyelash-eyebrow-threading-salon-website-design.webp" alt="Beauty salon website design example" loading="lazy" width="700" height="700"></div><figcaption>Salon &amp; beauty<span>Booking</span></figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="assets/ex-painter-website-design-theme.webp" alt="Painting contractor website design example" loading="lazy" width="700" height="700"></div><figcaption>Painting contractor<span>Leads</span></figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="assets/ex-podiatrist-website-design-theme.webp" alt="Podiatrist website design example" loading="lazy" width="700" height="700"></div><figcaption>Podiatry clinic<span>Medical</span></figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="assets/ex-real-estate-photography-website-design-theme-dark.webp" alt="Real estate photography website design example" loading="lazy" width="700" height="700"></div><figcaption>Real estate photo<span>Portfolio</span></figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="assets/ex-best-ice-cream-shop-website-design-theme.webp" alt="Ice cream shop website design example" loading="lazy" width="700" height="700"></div><figcaption>Ice cream shop<span>Retail</span></figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="assets/ex-fence-contractor-website-design-theme.webp" alt="Fence contractor website design example" loading="lazy" width="700" height="700"></div><figcaption>Fence contractor<span>Quotes</span></figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="assets/ex-car-audio-security-website-design.webp" alt="Car audio shop website design example" loading="lazy" width="700" height="700"></div><figcaption>Car audio &amp; security<span>Retail</span></figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="assets/ex-title-company-website-design-theme.webp" alt="Title company website design example" loading="lazy" width="700" height="700"></div><figcaption>Title company<span>Finance</span></figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="assets/ex-truck-accessories-store-website-design.webp" alt="Truck accessories store website design example" loading="lazy" width="700" height="700"></div><figcaption>Truck accessories<span>E-commerce</span></figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="assets/ex-snow-removal-website-design-theme.webp" alt="Snow removal website design example" loading="lazy" width="700" height="700"></div><figcaption>Snow removal<span>Service</span></figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="assets/ex-dryer-vent-cleaning-service-website-design-theme.webp" alt="Dryer vent cleaning website design example" loading="lazy" width="700" height="700"></div><figcaption>Dryer vent cleaning<span>Service</span></figcaption></figure>
-      <figure class="shot"><div class="frame"><img src="assets/ex-mobile-phone-repair-website-design.webp" alt="Phone repair shop website design example" loading="lazy" width="700" height="700"></div><figcaption>Phone repair<span>Retail</span></figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- Pricing -->
-<section class="section" style="padding-top:0" aria-labelledby="price-h">
-  <div class="wrap">
-    <div class="head split">
-      <div class="stack">
-        <span class="eyebrow">Simple, affordable pricing</span>
-        <h2 id="price-h" data-split>No complicated plans. No hidden fees.</h2>
-      </div>
-      <p class="lead" data-reveal>A one-time setup fee, then a website care plan that covers hosting, your domain and ongoing updates. Every project starts with a free design demo, and you pay nothing if you don't love it.</p>
-    </div>
-    <div class="prices" data-stagger>
-      <article class="card price spot">
-        <span class="num">Setup</span>
-        <h3>Website design &amp; setup</h3>
-        <div class="amt"><span>from</span><b>$499</b><span>one time</span></div>
-        <p>A professional, search-optimized site customized for your business. First 5 pages included; additional pages $100 each.</p>
-        <ul class="ticks"><li>Professional design &amp; stock photography</li><li>Content &amp; copywriting</li><li>Search engine optimization</li><li>Connect your domain &amp; socials</li></ul>
-        <a class="btn" href="contact.html?need=Website">Get started <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-      </article>
-      <article class="card price pop spot">
-        <span class="badge">3 plans</span>
-        <span class="num">Care plans</span>
-        <h3>Website care plans</h3>
-        <div class="amt"><span>from</span><b>$45</b><span>/ month</span></div>
-        <p>Hosting, your domain and ongoing care — Essential $45, Growth $79 or Premium $149 a month. Save about two months with yearly prepay.</p>
-        <ul class="ticks"><li>Secure hosting &amp; SSL certificate</li><li>Domain registration &amp; renewal</li><li>Weekly backups &amp; security updates</li><li>Content edits included every month</li></ul>
-        <a class="btn" href="solutions.html#care">Compare care plans <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-      </article>
-      <article class="card price spot">
-        <span class="num">Our edge</span>
-        <h3>Security &amp; HIPAA</h3>
-        <div class="amt"><span>from</span><b>$299</b><span>per project</span></div>
-        <p>Government-ready protection for businesses that handle sensitive data — from a website security checkup to a full HIPAA risk analysis.</p>
-        <ul class="ticks"><li>Small business security assessment</li><li>HIPAA security risk analysis</li><li>CMMC Level 1 &amp; 2 readiness guidance</li><li>HIPAA-ready hosting</li></ul>
-        <a class="btn" href="solutions.html#security">See security pricing <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-      </article>
-    </div>
-    <p class="center" style="margin-top:2rem" data-reveal><a class="link-arrow" href="solutions.html#compare">See how we compare to the competition <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-  </div>
-</section>
-
-<!-- Testimonials -->
-<section class="section dark" aria-labelledby="t-h">
-  <div class="wrap" style="max-width:1100px">
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:2.5rem">
-      <span class="eyebrow" id="t-h">What our customers say</span>
-      <span class="stars" aria-label="5 out of 5 stars"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z" fill="currentColor" stroke="none"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z" fill="currentColor" stroke="none"/></svg></span>
-    </div>
-    <div class="quotes" aria-live="polite">
-      <figure class="quote">
-        <blockquote>I was looking for a web design firm that could deliver high-quality work at an affordable price. That's exactly what I found. They created a website that exceeded my expectations and helped me stand out in my industry.</blockquote>
-        <figcaption><span class="avatar">T</span><span>Tiffany F.<br><small class="muted" style="font-weight:500">Small business owner</small></span></figcaption>
-      </figure>
-      <figure class="quote">
-        <blockquote>I was hesitant to invest in a website, but I'm so glad I did. The team was knowledgeable, responsive and patient with all my questions — and the result has helped me reach a wider audience and increase my sales.</blockquote>
-        <figcaption><span class="avatar">C</span><span>Chris S.<br><small class="muted" style="font-weight:500">Small business owner</small></span></figcaption>
-      </figure>
-      <figure class="quote">
-        <blockquote>They listened to my needs and created a site that perfectly reflects my brand and message. They got it done in a short amount of time, at a price that was very reasonable. I highly recommend them.</blockquote>
-        <figcaption><span class="avatar">S</span><span>Samantha H.<br><small class="muted" style="font-weight:500">Small business owner</small></span></figcaption>
-      </figure>
-    </div>
-    <div class="q-ctrl">
-      <div class="q-bars"><button aria-label="Testimonial 1"><i></i></button><button aria-label="Testimonial 2"><i></i></button><button aria-label="Testimonial 3"><i></i></button></div>
-      <div class="gallery-ctrl">
-        <button class="round" data-qprev aria-label="Previous testimonial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
-        <button class="round" data-qnext aria-label="Next testimonial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="section" aria-labelledby="faq-h">
-  <div class="wrap faq">
-    <div class="stack">
-      <span class="eyebrow">FAQ</span>
-      <h2 id="faq-h" data-split style="font-size:var(--fs-h2)">Commonly asked<br>questions.</h2>
-      <p class="lead" data-reveal>Still curious? <a class="link-arrow" href="contact.html">Ask us anything</a></p>
-    </div>
-    <div class="faq-list" data-stagger>
-      <details class="faq-item"><summary>Will you really design my site for free?<span class="pm" aria-hidden="true"></span></summary><div class="faq-body"><p>Yes. Every project starts with a free design demo so you're 100% happy with our work before you pay a dime. Once you approve the design and submit payment, we'll make any changes and complete your site.</p></div></details>
-      <details class="faq-item"><summary>What's included in a website care plan?<span class="pm" aria-hidden="true"></span></summary><div class="faq-body"><p>Every plan includes secure hosting and SSL, domain registration and renewal, weekly backups, software and security updates, uptime monitoring and monthly content edits — 30 minutes on Essential, 1 hour on Growth and 3 hours on Premium. Growth adds a monthly health report; Premium adds SEO and Google Business Profile updates and a quarterly speed and security review.</p></div></details>
-      <details class="faq-item"><summary>Do I own my domain?<span class="pm" aria-hidden="true"></span></summary><div class="faq-body"><p>Yes. Your domain is registered in your business name and managed by us, so you always own it.</p></div></details>
-      <details class="faq-item"><summary>What platform will my new site be built on?<span class="pm" aria-hidden="true"></span></summary><div class="faq-body"><p>A professional website platform built for small business and nonprofit sites. We use Rackspace and AWS for reliable hosting, and every site includes an SSL certificate on a 256-bit encrypted HTTPS connection.</p></div></details>
-      <details class="faq-item"><summary>Will my website look good on smartphones?<span class="pm" aria-hidden="true"></span></summary><div class="faq-body"><p>Yes. Every site we design is fully responsive, automatically adjusting to desktops, laptops, tablets and phones.</p></div></details>
-      <details class="faq-item"><summary>Do you offer SEO?<span class="pm" aria-hidden="true"></span></summary><div class="faq-body"><p>Yes. SEO is part of every build — we optimize your content and structure to improve visibility and ranking in search results.</p></div></details>
-      <details class="faq-item"><summary>Can I keep my domain from my previous site?<span class="pm" aria-hidden="true"></span></summary><div class="faq-body"><p>Generally yes, as long as you still own it. Depending on your provider there may be a transfer process or fee — our team is happy to help.</p></div></details>
-      <details class="faq-item"><summary>Do you work with businesses outside Jacksonville?<span class="pm" aria-hidden="true"></span></summary><div class="faq-body"><p>Absolutely. We're based in Jacksonville, NC and happily work with clients all over the country by phone, email or virtual meeting.</p></div></details>
-    </div>
-  </div>
-</section>
-
-<section class="section dark cta-band" aria-labelledby="cta-h">
-  <img class="ghost-logo" src="assets/logo.webp" alt="" loading="lazy">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">Free · 15 minutes · No obligation</span>
-      <h2 id="cta-h" data-split style="margin-top:1.2rem">Let's see what<br>your site is <span class="glowtext">leaving</span><br>on the table.</h2>
-    </div>
-    <div class="cta-side" data-reveal>
-      <p class="lead">Request a free technical site audit or a no-obligation design demo. If you don't love it, you pay nothing.</p>
-      <a class="btn" href="contact.html#audit" data-magnetic>Request my free audit <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
-      <a class="link-arrow" href="tel:+15619719512">or call (561) 971-9512 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-  </div>
-</section>
-
+<style>
+.end{background:var(--bright);color:#04282b;text-align:center}.end h2{font-size:clamp(42px,7.4vw,92px);font-weight:900}.end p{margin:20px auto 30px;font-size:20px}.end .row{justify-content:center}
+footer{background:var(--deep);color:#d7eeee;padding:52px 0 40px;font-size:16px}footer .in{display:grid;gap:22px}footer nav{all:unset;display:flex;flex-wrap:wrap;gap:4px 24px}footer nav a:not(.btn){font-size:16px;padding:10px 0;border:0;text-decoration:underline}
+</style>
+<section class="end" id="contact"><div class="in"><h2>Let’s show them some effort.</h2><p>Questions, ideas or a student in mind? Call us at <a href="tel:+15619719512"><b>(561) 971-9512</b></a>.</p><div class="row"><a class="btn" href="#help" data-go="sponsor" style="background:#04282b;color:#fff">Sponsor a student</a><a class="btn line" href="contact.html">Send a message</a></div></div></section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a class="brand" href="index.html"><img src="assets/logo-sm.webp" alt="" width="38" height="42"><span class="brand-txt"><b style="color:#fff">Truly Digital Solutions</b><span>Your friendly neighborhood web guys</span></span></a>
-        <p>Affordable websites, IT, cybersecurity and government-ready infrastructure for small businesses and nonprofits — in Jacksonville, NC and across the country.</p>
-        <div class="social">
-          <a href="https://www.facebook.com/profile.php?id=61566623883191" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8a0 0 0 0 1 0 0Z"/></svg></a>
-          <a href="mailto:TDSolutions@trutech.us" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
-          <a href="tel:+15619719512" aria-label="Call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></a>
-        </div>
-      </div>
-      <div>
-        <h4>Explore</h4>
-        <ul>
-          <li><a href="solutions.html">Solutions</a></li>
-          <li><a href="solutions.html#plans">Plans &amp; pricing</a></li>
-          <li><a href="shop.html">Shop</a></li>
-          <li><a href="solutions.html#care">Website care plans</a></li>
-          <li><a href="consulting.html">Consulting &amp; retainer</a></li>
-          <li><a href="work.html">Case studies</a></li>
-          <li><a href="about.html">About us</a></li>
-          <li><a href="government.html">Government contracting</a></li>
-          <li><a href="contact.html#audit">Free website audit</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="tel:+15619719512">(561) 971-9512</a></li>
-          <li><a href="mailto:TDSolutions@trutech.us">TDSolutions@trutech.us</a></li>
-          <li><a href="https://maps.google.com/?q=Jacksonville,+NC+28546" target="_blank" rel="noopener">Jacksonville, NC 28546</a></li>
-        </ul>
-        <div class="status" data-status style="margin-top:1.4rem"><i></i><span>Checking hours…</span></div>
-      </div>
-      <div>
-        <h4>Hours (ET)</h4>
-        <ul class="hours">
-          <li data-day="1"><span>Monday</span><span>10am – 5pm</span></li>
-          <li data-day="2"><span>Tuesday</span><span>Closed</span></li>
-          <li data-day="3"><span>Wednesday</span><span>10am – 5pm</span></li>
-          <li data-day="4"><span>Thursday</span><span>Closed</span></li>
-          <li data-day="5"><span>Friday</span><span>By appt.</span></li>
-          <li data-day="6"><span>Saturday</span><span>Closed</span></li>
-          <li data-day="0"><span>Sunday</span><span>Closed</span></li>
-        </ul>
-      </div>
-    </div>
-    <div class="foot-mega" aria-hidden="true">TRULY DIGITAL</div>
-    <div class="foot-bottom">
-      <span>© <span data-year>2026</span> Truly Digital Solutions, LLC. All rights reserved.</span>
-      <nav aria-label="Legal">
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="returns.html">Refunds</a>
-        <a href="accessibility.html">Accessibility</a>
-      </nav>
-    </div>
-  </div>
-</footer>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-<script src="main.js?v=6c8309dd" defer></script>
+<footer><div class="in"><p style="max-width:74ch"><b>TruTech Futures is a fiscally sponsored project of One Step Transitional Home Ministry, Inc., a 501(c)(3) nonprofit.</b></p><p>Truly Digital Solutions, TruTech. Jacksonville, NC 28546</p>
+<nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="accessibility.html">Accessibility</a><a href="returns.html">Returns</a><a href="https://www.facebook.com/profile.php?id=61566623883191">Facebook</a></nav></div></footer>
+<script>
+{
+// The Airtable forms behind the sign-up buttons. If a link is empty, its button opens the contact page.
+const FORMS={support:'https://airtable.com/appjHvuB388vCbOqX/pagpfHaU4dxn1iagH/form',join:'https://airtable.com/appjHvuB388vCbOqX/pagWAQXG6NTTNZ9F6/form'};
+const $=i=>document.getElementById(i);
+document.querySelectorAll('[data-form]').forEach(a=>a.href=FORMS[a.dataset.form]||'contact.html');
+const nav=$('nav'),mb=$('mb'),menu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)};
+mb.onclick=()=>menu(!nav.classList.contains('open'));nav.onclick=e=>{if(e.target.closest('a'))menu(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
+const kid=$('kid'),grown=$('grown'),age=$('age');
+const grow=()=>{const v=age.value/100,m=Math.min(1,Math.max(0,(v-.4)/.2));
+kid.style.opacity=1-m;grown.style.opacity=m;
+kid.style.transform=`translateX(-50%) scale(${.74+v*.3})`;grown.style.transform=`translateX(-50%) scale(${.74+v*.26})`;
+$('agel').textContent=v<.05?'Slide to see Jabari grow up':v<.5?'One class. One cardboard robot.':v<.95?'One mentor who believed in him.':'Look what he built.'};
+age.oninput=grow;grow();
+const tabs=[...document.querySelectorAll('[role=tab]')];
+const show=id=>tabs.forEach(t=>{const on=t.getAttribute('aria-controls')===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;$(t.getAttribute('aria-controls')).hidden=!on});
+tabs.forEach((t,i)=>{t.onclick=()=>show(t.getAttribute('aria-controls'));t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const x=tabs[(i+d+tabs.length)%tabs.length];x.focus();x.click()}}});
+show('sponsor');document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>show(a.dataset.go)));
+let n=1;const set=d=>{n=Math.min(27,Math.max(1,n+d));$('n').textContent=n;$('mo').textContent=`$${(12*n).toLocaleString()} a month`;$('yr').textContent=`or $${(144*n).toLocaleString()} for the year`};
+$('less').onclick=()=>set(-1);$('more').onclick=()=>set(1);
+}
+</script>
 </body>
 </html>

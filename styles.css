@@ -924,3 +924,7 @@
   .legal b { color: var(--fg); }
   .legal a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
   .legal .legal-nav { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font-family: var(--f-mono); font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; }
+
+/* Nine menu items: keep the brand on one line on smaller laptops */
+.brand-txt{white-space:nowrap}
+@media (min-width:1024px) and (max-width:1320px){.nav-links a{padding-inline:.5rem;font-size:.82rem}.nav .nav-links{gap:0}}

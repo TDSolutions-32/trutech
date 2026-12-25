@@ -244,7 +244,7 @@ def build():
         (ROOT / src.name).write_text(out)
         print("built", src.name)
     # The TruTech Futures homepage has its own design, so it is copied as is.
-    (ROOT / "index.html").write_text((ROOT / "_src" / "home" / "index.html").read_text())
+    (ROOT / "index.html").write_text((ROOT / "_src" / "home" / "index.html").read_text().replace("{{city}}", ver("assets/home-city.js")))
     print("built index.html (TruTech Futures home)")
     # The student page. Its game is bundled from _src/student/game.js (see README).
     home = (ROOT / "index.html").read_text()

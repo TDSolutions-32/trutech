@@ -21,3 +21,9 @@ The sign-up forms on the homepage send to the Apps Script inside the "TruTech Fu
     npm i three@0.170 esbuild
     npx esbuild _src/student/game.js --bundle --minify --format=esm --target=es2022 --outfile=assets/student-game.js
     python3 _src/build.py
+
+## Homepage city
+The 3D city on the homepage is `_src/home/city.js`. After changing it, bundle it and rebuild:
+
+    npx esbuild _src/home/city.js --bundle --minify --format=esm --target=es2022 --outfile=assets/home-city.js
+    python3 _src/build.py

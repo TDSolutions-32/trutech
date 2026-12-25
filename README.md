@@ -16,7 +16,7 @@ The homepage (`index.html`) is the TruTech Futures page. Edit `_src/home/index.h
 The sign-up forms on the homepage send to the Apps Script inside the "TruTech Futures Sign-ups" Google Sheet, which saves each entry and emails an alert. A copy of that script is in `_src/signup-backend.gs`; changes must be made in the Sheet (Extensions > Apps Script) and redeployed.
 
 ## Student page
-`students.html` is built from `_src/student/index.html` (page and sign-up form) and `_src/student/game.js` (the 3D coding levels). After changing the game, bundle it and rebuild:
+`students.html` is built from `_src/student/index.html` (page and sign-up form) `_src/student/game.js` (the coding levels) and `_src/student/world.js` (the 3D city; `letters.json` holds the WAKE UP letter shapes). After changing the game, bundle it and rebuild:
 
     npm i three@0.170 esbuild
     npx esbuild _src/student/game.js --bundle --minify --format=esm --target=es2022 --outfile=assets/student-game.js

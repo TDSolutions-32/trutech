@@ -22,6 +22,12 @@ The sign-up forms on the homepage send to the Apps Script inside the "TruTech Fu
     npx esbuild _src/student/game.js --bundle --minify --format=esm --target=es2022 --outfile=assets/student-game.js
     python3 _src/build.py
 
+## Level Up page (ages 18 to 28)
+`levelup.html` is built from `_src/level/index.html` (page and sign-up), `_src/level/level.js` (the four job missions) and `_src/level/world.js` (the 3D world). Pay figures come from the BLS Occupational Outlook Handbook (May 2025); check them once a year. After a change:
+
+    npx esbuild _src/level/level.js --bundle --minify --format=esm --target=es2022 --outfile=assets/levelup.js
+    python3 _src/build.py
+
 ## Homepage city
 The 3D city on the homepage is `_src/home/city.js`. After changing it, bundle it and rebuild:
 

@@ -246,6 +246,13 @@ def build():
     # The TruTech Futures homepage has its own design, so it is copied as is.
     (ROOT / "index.html").write_text((ROOT / "_src" / "home" / "index.html").read_text())
     print("built index.html (TruTech Futures home)")
+    # The student page. Its game is bundled from _src/student/game.js (see README).
+    home = (ROOT / "index.html").read_text()
+    signup = re.search(r"const SIGNUP='([^']+)'", home).group(1)
+    page = (ROOT / "_src" / "student" / "index.html").read_text()
+    page = page.replace("{{signup}}", signup).replace("{{game}}", ver("assets/student-game.js"))
+    (ROOT / "students.html").write_text(page)
+    print("built students.html (student page)")
 
 if __name__ == "__main__":
     build()

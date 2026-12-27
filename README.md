@@ -33,3 +33,6 @@ The 3D city on the homepage is `_src/home/city.js`. After changing it, bundle it
 
     npx esbuild _src/home/city.js --bundle --minify --format=esm --target=es2022 --outfile=assets/home-city.js
     python3 _src/build.py
+
+## Donation page
+`give.html` (trutech.us/give) comes from `_src/give/index.html`. QR codes on the TV ad and flyers point to it, so keep that address working. The PayPal link is `DONATE` in `_src/build.py`; change it there and rebuild to update the homepage and the donation page together.

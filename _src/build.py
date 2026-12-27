@@ -16,6 +16,8 @@ def ver(name):
     return hashlib.sha1((ROOT / name).read_bytes()).hexdigest()[:8]
 PAGES = ROOT / "_src" / "pages"
 
+# PayPal donate link. Change it here and rebuild: it feeds the homepage and give.html.
+DONATE = "https://www.paypal.com/donate/?hosted_button_id=NFBVVZYELHCPE"
 PHONE = "(561) 971-9512"
 TEL = "+15619719512"
 EMAIL = "TDSolutions@trutech.us"
@@ -243,8 +245,11 @@ def build():
         out = head(title, desc, nav) + header(nav) + '<main id="main">\n' + body + "</main>\n" + footer()
         (ROOT / src.name).write_text(out)
         print("built", src.name)
+    # The donation page that the QR codes on ads and flyers open. Never rename or remove give.html.
+    (ROOT / "give.html").write_text((ROOT / "_src" / "give" / "index.html").read_text().replace("{{donate}}", DONATE))
+    print("built give.html (donation page)")
     # The TruTech Futures homepage has its own design, so it is copied as is.
-    (ROOT / "index.html").write_text((ROOT / "_src" / "home" / "index.html").read_text().replace("{{city}}", ver("assets/home-city.js")))
+    (ROOT / "index.html").write_text((ROOT / "_src" / "home" / "index.html").read_text().replace("{{city}}", ver("assets/home-city.js")).replace("{{donate}}", DONATE))
     print("built index.html (TruTech Futures home)")
     # The student page. Its game is bundled from _src/student/game.js (see README).
     home = (ROOT / "index.html").read_text()

@@ -148,6 +148,9 @@ const show=id=>tabs.forEach(t=>{const on=t.getAttribute('aria-controls')===id;t.
 tabs.forEach((t,i)=>{t.onclick=()=>show(t.getAttribute('aria-controls'));t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const x=tabs[(i+d+tabs.length)%tabs.length];x.focus();x.click()}}});
 show('sponsor');document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>show(a.dataset.go)));
 let n=1;const set=d=>{n=Math.min(27,Math.max(1,n+d));$('n').textContent=n;$('mo').textContent=`$${(12*n).toLocaleString()} a month`;$('pa').textContent=`$${(12*n).toLocaleString()}`;$('yr').textContent=`or $${(144*n).toLocaleString()} for the year`;const b=x=>`<b>${x}</b>`;$('tally').innerHTML=n===27?`${b(27)} students. The whole block is up. That’s our first goal.`:n===1?`${b(1)} student. ${b(1)} new building. Add more and watch the block grow.`:`${b(n)} students. ${b(n)} new buildings. ${27-n} more would fill the block.`;dispatchEvent(new CustomEvent('students',{detail:n}))};
+// Links like /#mentor and /#hire (used on give.html) open that tab.
+const jump=()=>{const h=location.hash.slice(1);if(h==='mentor'||h==='hire'){show(h);requestAnimationFrame(()=>$('help').scrollIntoView({behavior:'instant'}))}};
+addEventListener('hashchange',jump);addEventListener('load',()=>{jump();setTimeout(()=>scrollY<innerHeight&&jump(),600)});
 const ages=$('ages');document.querySelectorAll('[data-age]').forEach(l=>l.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||!ages.showModal)return;e.preventDefault();ages.showModal();$('agt').focus()}));$('agx').onclick=()=>ages.close();ages.addEventListener('click',e=>{if(e.target===ages)ages.close()});
 $('less').onclick=()=>set(-1);$('more').onclick=()=>set(1);
 const dlg=$('dlg'),F={support:$('f-support')},TITLE={support:'Lend a hand'};

@@ -245,18 +245,19 @@ def build():
         out = head(title, desc, nav) + header(nav) + '<main id="main">\n' + body + "</main>\n" + footer()
         (ROOT / src.name).write_text(out)
         print("built", src.name)
+    # The message wall on the homepage and thank-you page: assets/wall.js plus the sign-up link.
+    signup = re.search(r"const SIGNUP='([^']+)'", (ROOT / "_src" / "home" / "index.html").read_text()).group(1)
+    fill = lambda s: s.replace("{{signup}}", signup).replace("{{wall}}", ver("assets/wall.js"))
     # The donation page that the QR codes on ads and flyers open. Never rename or remove give.html.
     (ROOT / "give.html").write_text((ROOT / "_src" / "give" / "index.html").read_text().replace("{{donate}}", DONATE))
     print("built give.html (donation page)")
     # Where PayPal returns donors: https://trutech.us/thank-you (set in the PayPal button). Never rename.
-    (ROOT / "thank-you.html").write_text((ROOT / "_src" / "thankyou" / "index.html").read_text())
+    (ROOT / "thank-you.html").write_text(fill((ROOT / "_src" / "thankyou" / "index.html").read_text()))
     print("built thank-you.html (donor thank-you page)")
     # The TruTech Futures homepage has its own design, so it is copied as is.
-    (ROOT / "index.html").write_text((ROOT / "_src" / "home" / "index.html").read_text().replace("{{city}}", ver("assets/home-city.js")).replace("{{donate}}", DONATE))
+    (ROOT / "index.html").write_text(fill((ROOT / "_src" / "home" / "index.html").read_text()).replace("{{city}}", ver("assets/home-city.js")).replace("{{donate}}", DONATE))
     print("built index.html (TruTech Futures home)")
     # The student page. Its game is bundled from _src/student/game.js (see README).
-    home = (ROOT / "index.html").read_text()
-    signup = re.search(r"const SIGNUP='([^']+)'", home).group(1)
     page = (ROOT / "_src" / "student" / "index.html").read_text()
     page = page.replace("{{signup}}", signup).replace("{{game}}", ver("assets/student-game.js"))
     (ROOT / "students.html").write_text(page)

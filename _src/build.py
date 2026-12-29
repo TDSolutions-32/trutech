@@ -248,6 +248,9 @@ def build():
     # The donation page that the QR codes on ads and flyers open. Never rename or remove give.html.
     (ROOT / "give.html").write_text((ROOT / "_src" / "give" / "index.html").read_text().replace("{{donate}}", DONATE))
     print("built give.html (donation page)")
+    # Where PayPal returns donors: https://trutech.us/thank-you (set in the PayPal button). Never rename.
+    (ROOT / "thank-you.html").write_text((ROOT / "_src" / "thankyou" / "index.html").read_text())
+    print("built thank-you.html (donor thank-you page)")
     # The TruTech Futures homepage has its own design, so it is copied as is.
     (ROOT / "index.html").write_text((ROOT / "_src" / "home" / "index.html").read_text().replace("{{city}}", ver("assets/home-city.js")).replace("{{donate}}", DONATE))
     print("built index.html (TruTech Futures home)")

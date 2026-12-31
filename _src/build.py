@@ -17,7 +17,7 @@ def ver(name):
 PAGES = ROOT / "_src" / "pages"
 
 # PayPal donate link. Change it here and rebuild: it feeds the homepage and give.html.
-DONATE = "https://www.paypal.com/donate/?hosted_button_id=NFBVVZYELHCPE"
+DONATE = "https://www.paypal.com/donate/?hosted_button_id=A2JR3SXM4WKPE"
 PHONE = "(561) 971-9512"
 TEL = "+15619719512"
 EMAIL = "TDSolutions@trutech.us"
